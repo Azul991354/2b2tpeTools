@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "curiosity": "Honey never spoils and can remain edible for thousands of years if stored properly."
+  },
+  {
+    "id": 2,
+    "curiosity": "Octopuses have three hearts, nine brains, and blue blood."
+  },
+  {
+    "id": 3,
+    "curiosity": "A day on Venus is longer than a year on Venus."
+  },
+  {
+    "id": 4,
+    "curiosity": "Bananas are berries, while strawberries are not."
+  },
+  {
+    "id": 5,
+    "curiosity": "Wombat poop is cube-shaped, which helps keep it from rolling away."
+  },
+  {
+    "id": 6,
+    "curiosity": "There are more trees on Earth than stars in the Milky Way galaxy."
+  },
+  {
+    "id": 7,
+    "curiosity": "Sharks existed on Earth before trees did."
+  },
+  {
+    "id": 8,
+    "curiosity": "A group of flamingos is called a flamboyance."
+  },
+  {
+    "id": 9,
+    "curiosity": "Sea otters hold hands while sleeping so they do not drift apart."
+  },
+  {
+    "id": 10,
+    "curiosity": "Oxford University is older than the Aztec Empire."
+  },
+  {
+    "id": 11,
+    "curiosity": "Butterflies taste with their feet."
+  },
+  {
+    "id": 12,
+    "curiosity": "The Eiffel Tower can grow up to 15 centimeters taller during hot summer days due to thermal expansion."
+  },
+  {
+    "id": 13,
+    "curiosity": "Cows have best friends and can become stressed when separated from them."
+  },
+  {
+    "id": 14,
+    "curiosity": "A bolt of lightning is about five times hotter than the surface of the Sun."
+  },
+  {
+    "id": 15,
+    "curiosity": "Koalas have fingerprints that are nearly identical to human fingerprints."
+  },
+  {
+    "id": 16,
+    "curiosity": "The shortest war in recorded history lasted between 38 and 45 minutes between Britain and Zanzibar in 1896."
+  },
+  {
+    "id": 17,
+    "curiosity": "Sloths can hold their breath underwater for up to 40 minutes, longer than dolphins."
+  },
+  {
+    "id": 18,
+    "curiosity": "Hot water can freeze faster than cold water under certain conditions, known as the Mpemba effect."
+  },
+  {
+    "id": 19,
+    "curiosity": "A single strand of spider silk is stronger than steel of the same thickness."
+  },
+  {
+    "id": 20,
+    "curiosity": "The Moon is slowly drifting away from Earth by about 3.8 centimeters per year."
+  },
+  {
+    "id": 21,
+    "curiosity": "Dolphins call each other by unique whistle names."
+  },
+  {
+    "id": 22,
+    "curiosity": "Scotland's national animal is the unicorn."
+  },
+  {
+    "id": 23,
+    "curiosity": "Humans share about 60% of their DNA with bananas."
+  },
+  {
+    "id": 24,
+    "curiosity": "Tardigrades can survive extreme temperatures, radiation, and even the vacuum of space."
+  },
+  {
+    "id": 25,
+    "curiosity": "Nintendo was founded in 1889 as a playing card company."
+  },
+  {
+    "id": 26,
+    "curiosity": "A cloud can weigh more than a million pounds."
+  },
+  {
+    "id": 27,
+    "curiosity": "Cats have over 200 muscles controlling their ears, allowing them to rotate them 180 degrees."
+  },
+  {
+    "id": 28,
+    "curiosity": "The inventor of the Pringles can is buried in one."
+  },
+  {
+    "id": 29,
+    "curiosity": "Saturn has a density lower than water, meaning it would float in a giant bathtub."
+  },
+  {
+    "id": 30,
+    "curiosity": "Rats laugh when tickled."
+  },
+  {
+    "id": 31,
+    "curiosity": "There is a species of jellyfish, Turritopsis dohrnii, that can revert to its polyp stage and potentially live indefinitely."
+  },
+  {
+    "id": 32,
+    "curiosity": "The human nose can detect over a trillion different scents."
+  },
+  {
+    "id": 33,
+    "curiosity": "Vending machines are statistically deadlier than sharks in terms of annual human fatalities."
+  },
+  {
+    "id": 34,
+    "curiosity": "An ostrich's eye is larger than its brain."
+  },
+  {
+    "id": 35,
+    "curiosity": "Australia is wider than the Moon."
+  },
+  {
+    "id": 36,
+    "curiosity": "Mantis shrimp can punch with the speed of a .22-caliber bullet."
+  },
+  {
+    "id": 37,
+    "curiosity": "A group of crows is called a murder."
+  },
+  {
+    "id": 38,
+    "curiosity": "The heart of a blue whale is roughly the size of a small car."
+  },
+  {
+    "id": 39,
+    "curiosity": "Alaska is the only U.S. state that can be spelled using only one row of a standard QWERTY keyboard."
+  },
+  {
+    "id": 40,
+    "curiosity": "Penguins propose to their mates with pebbles."
+  },
+  {
+    "id": 41,
+    "curiosity": "Space is completely silent because there is no air for sound waves to travel through."
+  },
+  {
+    "id": 42,
+    "curiosity": "Elephants are one of the few animals that can recognize themselves in a mirror."
+  },
+  {
+    "id": 43,
+    "curiosity": "The longest English word without a true vowel (a, e, i, o, u) is rhythms."
+  },
+  {
+    "id": 44,
+    "curiosity": "A sneeze travels at roughly 100 miles per hour."
+  },
+  {
+    "id": 45,
+    "curiosity": "Armadillos almost always give birth to identical quadruplets."
+  },
+  {
+    "id": 46,
+    "curiosity": "The first oranges were actually green and yellowish rather than bright orange."
+  },
+  {
+    "id": 47,
+    "curiosity": "Chameleons change color not just for camouflage, but also to regulate temperature and communicate."
+  },
+  {
+    "id": 48,
+    "curiosity": "There are more possible iterations of a game of chess than atoms in the observable universe."
+  },
+  {
+    "id": 49,
+    "curiosity": "Hummingbirds are the only birds that can fly backward."
+  },
+  {
+    "id": 50,
+    "curiosity": "The Pacific Ocean is wider than the Moon."
+  },
+  {
+    "id": 51,
+    "curiosity": "Your stomach produces a new layer of mucus every two weeks so it does not digest itself."
+  },
+  {
+    "id": 52,
+    "curiosity": "Polar bear skin is actually black beneath their translucent white fur."
+  },
+  {
+    "id": 53,
+    "curiosity": "A jiffy is an actual unit of time in physics and computing."
+  },
+  {
+    "id": 54,
+    "curiosity": "Peanuts are not true nuts; they are legumes."
+  },
+  {
+    "id": 55,
+    "curiosity": "Giraffes have the same number of neck vertebrae as humans—seven."
+  },
+  {
+    "id": 56,
+    "curiosity": "Venus spins backward compared to most other planets in our solar system."
+  },
+  {
+    "id": 57,
+    "curiosity": "Dogs' noses have unique prints much like human fingerprints."
+  },
+  {
+    "id": 58,
+    "curiosity": "The Great Wall of China is not visible from space with the naked eye."
+  },
+  {
+    "id": 59,
+    "curiosity": "A woodpecker's tongue wraps all the way around its skull to cushion its brain from impacts."
+  },
+  {
+    "id": 60,
+    "curiosity": "Water can boil and freeze at the same time under specific pressure and temperature conditions called the triple point."
+  },
+  {
+    "id": 61,
+    "curiosity": "Almonds are technically the seeds of fruits related to peaches and plums."
+  },
+  {
+    "id": 62,
+    "curiosity": "A blue whale's tongue can weigh as much as an elephant."
+  },
+  {
+    "id": 63,
+    "curiosity": "The letter Q does not appear in any U.S. state name."
+  },
+  {
+    "id": 64,
+    "curiosity": "Cheetahs cannot roar; instead, they chirp, purr, and meow like domestic cats."
+  },
+  {
+    "id": 65,
+    "curiosity": "Apollo astronauts' footprints on the Moon could last for millions of years because there is no wind or water to erase them."
+  },
+  {
+    "id": 66,
+    "curiosity": "Banging your head against a wall for one hour burns about 150 calories."
+  },
+  {
+    "id": 67,
+    "curiosity": "Some turtles can breathe through their rear ends during winter hibernation."
+  },
+  {
+    "id": 68,
+    "curiosity": "The human brain uses about 20% of the body's total energy despite making up only around 2% of its weight."
+  },
+  {
+    "id": 69,
+    "curiosity": "A group of pugs is called a grumble."
+  },
+  {
+    "id": 70,
+    "curiosity": "Mars has the largest volcano in the solar system, Olympus Mons, which is nearly three times taller than Mount Everest."
+  },
+  {
+    "id": 71,
+    "curiosity": "Avocados are poisonous to birds, horses, and several other animals."
+  },
+  {
+    "id": 72,
+    "curiosity": "A newborn kangaroo is about the size of a lima bean."
+  },
+  {
+    "id": 73,
+    "curiosity": "The most common color in the world on national flags is red."
+  },
+  {
+    "id": 74,
+    "curiosity": "Frogs absorb water through their skin rather than drinking it with their mouths."
+  },
+  {
+    "id": 75,
+    "curiosity": "The longest recorded flight of a chicken lasted 13 seconds."
+  },
+  {
+    "id": 76,
+    "curiosity": "Helium is the only element that cannot be solidified by lowering its temperature to absolute zero at normal atmospheric pressure."
+  },
+  {
+    "id": 77,
+    "curiosity": "Starfish do not have brains or blood."
+  },
+  {
+    "id": 78,
+    "curiosity": "A sneeze causes your heart rhythm to briefly change, though it does not stop your heart."
+  },
+  {
+    "id": 79,
+    "curiosity": "Canada has more lakes than the rest of the world's lakes combined."
+  },
+  {
+    "id": 80,
+    "curiosity": "Beavers have orange teeth because their enamel contains iron, making it extra strong."
+  },
+  {
+    "id": 81,
+    "curiosity": "Neutron stars can spin hundreds of times per second."
+  },
+  {
+    "id": 82,
+    "curiosity": "Apples float in water because about 25% of their volume is air."
+  },
+  {
+    "id": 83,
+    "curiosity": "A group of owls is called a parliament."
+  },
+  {
+    "id": 84,
+    "curiosity": "The human small intestine is roughly 20 feet long on average."
+  },
+  {
+    "id": 85,
+    "curiosity": "Mice sing ultrasonic songs that humans cannot hear without special equipment."
+  },
+  {
+    "id": 86,
+    "curiosity": "A year on Mercury lasts just 88 Earth days."
+  },
+  {
+    "id": 87,
+    "curiosity": "The hashtag symbol (#) is officially called an octothorpe."
+  },
+  {
+    "id": 88,
+    "curiosity": "Honeybees can recognize human faces."
+  },
+  {
+    "id": 89,
+    "curiosity": "Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid of Giza."
+  },
+  {
+    "id": 90,
+    "curiosity": "A snail can sleep for up to three years if conditions are too dry or cold."
+  },
+  {
+    "id": 91,
+    "curiosity": "Glass is an amorphous solid that lacks a regular crystalline structure."
+  },
+  {
+    "id": 92,
+    "curiosity": "Elephants can hear low-frequency rumbles through their feet."
+  },
+  {
+    "id": 93,
+    "curiosity": "The dot over a lowercase i or j is called a tittle."
+  },
+  {
+    "id": 94,
+    "curiosity": "Some species of bamboo can grow more than three feet in a single day."
+  },
+  {
+    "id": 95,
+    "curiosity": "A group of ferrets is called a business."
+  },
+  {
+    "id": 96,
+    "curiosity": "Pluto has a heart-shaped glacier on its surface called Tombaugh Regio."
+  },
+  {
+    "id": 97,
+    "curiosity": "Your bones are constantly remodeling themselves and are completely renewed roughly every decade."
+  },
+  {
+    "id": 98,
+    "curiosity": "Cows have four stomach compartments to help break down tough plant fibers."
+  },
+  {
+    "id": 99,
+    "curiosity": "The shortest complete sentence in English is 'I am.'"
+  },
+  {
+    "id": 100,
+    "curiosity": "A cockroach can live for about a week without its head before dying of thirst."
+  },
+  {
+    "id": 101,
+    "curiosity": "Gold is so malleable that a single ounce can be beaten into a sheet covering roughly 100 square feet."
+  },
+  {
+    "id": 102,
+    "curiosity": "Reindeer eyes change color from gold in summer to blue in winter to adapt to changing light."
+  },
+  {
+    "id": 103,
+    "curiosity": "The first computer programmer was Ada Lovelace in the 19th century."
+  },
+  {
+    "id": 104,
+    "curiosity": "Pineapples take about two to three years to grow and bear fruit."
+  },
+  {
+    "id": 105,
+    "curiosity": "A group of rhinos is called a crash."
+  },
+  {
+    "id": 106,
+    "curiosity": "Light from the Sun takes about eight minutes and 20 seconds to reach Earth."
+  },
+  {
+    "id": 107,
+    "curiosity": "Fingernails grow faster than toenails."
+  },
+  {
+    "id": 108,
+    "curiosity": "The Atlantic Ocean is gradually getting wider by a few centimeters each year."
+  },
+  {
+    "id": 109,
+    "curiosity": "Camels have three eyelids to protect their eyes from blowing sand."
+  },
+  {
+    "id": 110,
+    "curiosity": "The word 'robot' comes from a Czech word meaning forced labor or drudgery."
+  },
+  {
+    "id": 111,
+    "curiosity": "Rabbits cannot vomit."
+  },
+  {
+    "id": 112,
+    "curiosity": "A single teaspoon of neutron star material would weigh about a billion tons on Earth."
+  },
+  {
+    "id": 113,
+    "curiosity": "Winkles and limpets have teeth made of goethite, one of the strongest biological materials known."
+  },
+  {
+    "id": 114,
+    "curiosity": "The oldest known living tree is a bristlecone pine in California that is nearly 5,000 years old."
+  },
+  {
+    "id": 115,
+    "curiosity": "A group of jellyfish is called a smack."
+  },
+  {
+    "id": 116,
+    "curiosity": "Mercury is the second-hottest planet in the solar system despite being closest to the Sun."
+  },
+  {
+    "id": 117,
+    "curiosity": "Babies are born without kneecaps; cartilage slowly turns into bone over several years."
+  },
+  {
+    "id": 118,
+    "curiosity": "Watermelons are 92% water by weight."
+  },
+  {
+    "id": 119,
+    "curiosity": "A pangolin curls into a tight ball for protection when threatened."
+  },
+  {
+    "id": 120,
+    "curiosity": "The microwave oven was invented accidentally after radar engineer Percy Spencer noticed a candy bar melted in his pocket."
+  },
+  {
+    "id": 121,
+    "curiosity": "Seahorses are the only known animals where the males carry and give birth to the young."
+  },
+  {
+    "id": 122,
+    "curiosity": "A day on Mars is about 24 hours and 37 minutes long."
+  },
+  {
+    "id": 123,
+    "curiosity": "The fear of long words is ironically called hippopotomonstrosesquippedaliophobia."
+  },
+  {
+    "id": 124,
+    "curiosity": "Chinchillas have the densest fur of any land mammal, helping protect them from cold and parasites."
+  },
+  {
+    "id": 125,
+    "curiosity": "The rubber eraser was named after its use in rubbing out pencil marks."
+  },
+  {
+    "id": 126,
+    "curiosity": "A group of hippos is called a bloat."
+  },
+  {
+    "id": 127,
+    "curiosity": "Diamond and graphite are both made entirely of carbon atoms arranged differently."
+  },
+  {
+    "id": 128,
+    "curiosity": "Squirrels plant thousands of trees every year by forgetting where they buried their nuts."
+  },
+  {
+    "id": 129,
+    "curiosity": "The Great Barrier Reef is the largest living structure on Earth and can be seen from space."
+  },
+  {
+    "id": 130,
+    "curiosity": "Mosquitoes are attracted to carbon dioxide, body heat, and certain skin odors."
+  },
+  {
+    "id": 131,
+    "curiosity": "A group of lemurs is called a conspiracy."
+  },
+  {
+    "id": 132,
+    "curiosity": "Uranus rotates on its side with an axial tilt of nearly 98 degrees."
+  },
+  {
+    "id": 133,
+    "curiosity": "The human body contains enough iron to make a small nail about three inches long."
+  },
+  {
+    "id": 134,
+    "curiosity": "Octopuses have copper-based hemocyanin in their blood instead of iron-based hemoglobin."
+  },
+  {
+    "id": 135,
+    "curiosity": "The first webcam was created at Cambridge University to monitor a coffee pot so people would not walk there for an empty pot."
+  },
+  {
+    "id": 136,
+    "curiosity": "A group of frogs is called an army."
+  },
+  {
+    "id": 137,
+    "curiosity": "Honeybees dance to communicate the direction and distance of food sources to other bees."
+  },
+  {
+    "id": 138,
+    "curiosity": "Mount Everest grows by a few millimeters each year due to tectonic plate movement."
+  },
+  {
+    "id": 139,
+    "curiosity": "Bats are the only mammals capable of sustained true flight."
+  },
+  {
+    "id": 140,
+    "curiosity": "A group of ravens is called an unkindness."
+  },
+  {
+    "id": 141,
+    "curiosity": "Neptune takes about 165 Earth years to complete one orbit around the Sun."
+  },
+  {
+    "id": 142,
+    "curiosity": "Your ears and nose continue to grow slightly throughout your life."
+  },
+  {
+    "id": 143,
+    "curiosity": "Crows can recognize individual human faces and hold grudges or show favor accordingly."
+  },
+  {
+    "id": 144,
+    "curiosity": "The shortest month of the year is February, with 28 days in common years and 29 in leap years."
+  },
+  {
+    "id": 145,
+    "curiosity": "A group of baboons is called a troop."
+  },
+  {
+    "id": 146,
+    "curiosity": "Sound travels about four times faster in water than in air."
+  },
+  {
+    "id": 147,
+    "curiosity": "Alpacas hum when they are curious, bored, nervous, or content."
+  },
+  {
+    "id": 148,
+    "curiosity": "The Statue of Liberty was a gift from France to the United States."
+  },
+  {
+    "id": 149,
+    "curiosity": "Some moths have ears on their wings or thorax to detect the ultrasonic calls of hunting bats."
+  },
+  {
+    "id": 150,
+    "curiosity": "A standard deck of playing cards has 52 cards, 4 suits, and 13 ranks per suit."
+  },
+  {
+    "id": 151,
+    "curiosity": "Platypuses do not have stomachs; their esophagus connects directly to their intestines."
+  },
+  {
+    "id": 152,
+    "curiosity": "The total weight of all ants on Earth is comparable to or greater than the weight of all wild birds and mammals combined."
+  },
+  {
+    "id": 153,
+    "curiosity": "A day on Jupiter is the shortest of all the planets in our solar system, lasting less than 10 hours."
+  },
+  {
+    "id": 154,
+    "curiosity": "Cats cannot taste sweetness because they lack the necessary taste receptor gene."
+  },
+  {
+    "id": 155,
+    "curiosity": "The loudest sound ever recorded in modern history was the 1883 eruption of Krakatoa."
+  },
+  {
+    "id": 156,
+    "curiosity": "Human teeth are the only part of the body that cannot heal themselves."
+  },
+  {
+    "id": 157,
+    "curiosity": "A group of porcupines is called a prickle."
+  },
+  {
+    "id": 158,
+    "curiosity": "The Sahara Desert was once a lush, green landscape with lakes and rivers thousands of years ago."
+  },
+  {
+    "id": 159,
+    "curiosity": "Dragonflies have six legs but cannot walk."
+  },
+  {
+    "id": 160,
+    "curiosity": "The world's oldest known recipe is for beer, found on a 4,000-year-old Sumerian tablet."
+  },
+  {
+    "id": 161,
+    "curiosity": "Beluga whales are nicknamed 'canaries of the sea' because of their wide range of vocalizations."
+  },
+  {
+    "id": 162,
+    "curiosity": "A cubic inch of human bone can bear a load of roughly 19,000 pounds."
+  },
+  {
+    "id": 163,
+    "curiosity": "There is a giant cloud of alcohol in space near the constellation Aquila containing enough ethyl alcohol to fill trillions of pints."
+  },
+  {
+    "id": 164,
+    "curiosity": "Male ostriches can roar like lions."
+  },
+  {
+    "id": 165,
+    "curiosity": "The Vatican City is the smallest independent state in the world by both area and population."
+  },
+  {
+    "id": 166,
+    "curiosity": "Komodo dragons have venomous bites that prevent blood from clotting."
+  },
+  {
+    "id": 167,
+    "curiosity": "The human eye can distinguish approximately 10 million different colors."
+  },
+  {
+    "id": 168,
+    "curiosity": "Squirrels can fall from heights of up to 100 feet without getting hurt thanks to their bushy tails acting as parachutes."
+  },
+  {
+    "id": 169,
+    "curiosity": "The first alarm clock could only ring at 4:00 a.m."
+  },
+  {
+    "id": 170,
+    "curiosity": "Hippopotamuses secrete a natural reddish oily substance that acts as both sunscreen and moisturizer."
+  },
+  {
+    "id": 171,
+    "curiosity": "An ant can lift and carry objects up to 50 times its own body weight."
+  },
+  {
+    "id": 172,
+    "curiosity": "The word 'nerd' was first coined by Dr. Seuss in his 1950 book 'If I Ran the Zoo.'"
+  },
+  {
+    "id": 173,
+    "curiosity": "Axolotls can regenerate entire limbs, parts of their heart, and even portions of their brain."
+  },
+  {
+    "id": 174,
+    "curiosity": "Venus is the brightest natural object in Earth's night sky after the Moon."
+  },
+  {
+    "id": 175,
+    "curiosity": "A group of stingrays is called a fever."
+  },
+  {
+    "id": 176,
+    "curiosity": "The average cumulus cloud moves at about 30 miles per hour."
+  },
+  {
+    "id": 177,
+    "curiosity": "Lemons float in water, while limes sink because limes are slightly denser."
+  },
+  {
+    "id": 178,
+    "curiosity": "Ancient Romans used crushed mouse brains as toothpaste."
+  },
+  {
+    "id": 179,
+    "curiosity": "Chameleons' tongues can be twice as long as their entire bodies."
+  },
+  {
+    "id": 180,
+    "curiosity": "There are more possible ways to shuffle a standard 52-card deck than there are atoms on Earth."
+  },
+  {
+    "id": 181,
+    "curiosity": "Narwhals' long spiral tusks are actually overgrown upper left canine teeth."
+  },
+  {
+    "id": 182,
+    "curiosity": "The first email was sent by computer engineer Ray Tomlinson to himself in 1971."
+  },
+  {
+    "id": 183,
+    "curiosity": "Sea cucumbers eject parts of their internal organs to distract predators and later regenerate them."
+  },
+  {
+    "id": 184,
+    "curiosity": "Mount Chimborazo in Ecuador has the peak farthest from Earth's center due to the planet's equatorial bulge."
+  },
+  {
+    "id": 185,
+    "curiosity": "A group of zebras is called a dazzle."
+  },
+  {
+    "id": 186,
+    "curiosity": "Corneas are the only parts of the human body with no blood supply; they get oxygen directly from the air."
+  },
+  {
+    "id": 187,
+    "curiosity": "The world's deepest postbox is located underwater in Susami Bay, Japan, 10 meters below the surface."
+  },
+  {
+    "id": 188,
+    "curiosity": "Tigers have striped skin, not just striped fur."
+  },
+  {
+    "id": 189,
+    "curiosity": "A single bolt of lightning contains enough energy to toast about 100,000 slices of bread."
+  },
+  {
+    "id": 190,
+    "curiosity": "Pigeons can recognize all 26 letters of the English alphabet."
+  },
+  {
+    "id": 191,
+    "curiosity": "Iceland has no mosquitoes."
+  },
+  {
+    "id": 192,
+    "curiosity": "The inventor of the Rubik's Cube, Ernő Rubik, took a whole month to solve his own puzzle the first time."
+  },
+  {
+    "id": 193,
+    "curiosity": "A shrimp's heart is located in its head."
+  },
+  {
+    "id": 194,
+    "curiosity": "The Mariana Trench is deeper than Mount Everest is tall."
+  },
+  {
+    "id": 195,
+    "curiosity": "Goats have rectangular pupils that give them a wide 320-to-340-degree field of vision."
+  },
+  {
+    "id": 196,
+    "curiosity": "A group of kangaroos is called a mob."
+  },
+  {
+    "id": 197,
+    "curiosity": "The Eiffel Tower was originally intended to be dismantled after 20 years."
+  },
+  {
+    "id": 198,
+    "curiosity": "Owls cannot move their eyeballs; instead, they can rotate their heads up to 270 degrees."
+  },
+  {
+    "id": 199,
+    "curiosity": "Tomatoes were once feared in Europe and nicknamed 'poison apples' because wealthy people died after eating them off pewter plates."
+  },
+  {
+    "id": 200,
+    "curiosity": "A flea can jump up to 200 times its own body length."
+  },
+  {
+    "id": 201,
+    "curiosity": "The Sun makes up about 99.86% of the total mass of our entire solar system."
+  },
+  {
+    "id": 202,
+    "curiosity": "Dogs dream just like humans do, often twitching their paws during REM sleep."
+  },
+  {
+    "id": 203,
+    "curiosity": "The longest place name in the world is Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu in New Zealand."
+  },
+  {
+    "id": 204,
+    "curiosity": "Clownfish are all born male and can change their sex to female when needed."
+  },
+  {
+    "id": 205,
+    "curiosity": "A group of giraffes is called a tower."
+  },
+  {
+    "id": 206,
+    "curiosity": "Hot air rises because it is less dense than cooler air."
+  },
+  {
+    "id": 207,
+    "curiosity": "Wood frogs can freeze solid during winter and thaw back to life in spring."
+  },
+  {
+    "id": 208,
+    "curiosity": "The average human walks the equivalent of five times around the Earth in a lifetime."
+  },
+  {
+    "id": 209,
+    "curiosity": "Raccoons have hypersensitive front paws that become even more sensitive when wet."
+  },
+  {
+    "id": 210,
+    "curiosity": "The Apollo 11 guidance computer had less processing power than a modern smartphone."
+  },
+  {
+    "id": 211,
+    "curiosity": "A group of jellyfish can also be called a bloom or a swarm."
+  },
+  {
+    "id": 212,
+    "curiosity": "Porcupines float in water because their quills are hollow and filled with air."
+  },
+  {
+    "id": 213,
+    "curiosity": "The human liver is the only internal organ capable of regenerating lost tissue."
+  },
+  {
+    "id": 214,
+    "curiosity": "A group of squirrels is called a scurry."
+  },
+  {
+    "id": 215,
+    "curiosity": "Saturn's rings are mostly made of chunks of ice and rock."
+  },
+  {
+    "id": 216,
+    "curiosity": "Flamingos are born with gray feathers; their pink color comes from carotenoids in their diet."
+  },
+  {
+    "id": 217,
+    "curiosity": "The first commercial passenger flight lasted just 23 minutes across Tampa Bay in 1914."
+  },
+  {
+    "id": 218,
+    "curiosity": "Bees have five eyes: two large compound eyes and three smaller simple eyes on top of their heads."
+  },
+  {
+    "id": 219,
+    "curiosity": "A group of hedgehogs is called an array."
+  },
+  {
+    "id": 220,
+    "curiosity": "The coldest temperature ever recorded on Earth was -89.2°C (-128.6°F) at Vostok Station in Antarctica."
+  },
+  {
+    "id": 221,
+    "curiosity": "Manatees replace their teeth continuously throughout their lives, much like conveyor belts."
+  },
+  {
+    "id": 222,
+    "curiosity": "The dot on top of a question mark or exclamation point is also called a tittle."
+  },
+  {
+    "id": 223,
+    "curiosity": "Walruses use their whiskers to detect shellfish on the dark ocean floor."
+  },
+  {
+    "id": 224,
+    "curiosity": "A group of eagles is called a convocation."
+  },
+  {
+    "id": 225,
+    "curiosity": "Glass frogs have translucent skin on their bellies, making their internal organs visible."
+  },
+  {
+    "id": 226,
+    "curiosity": "The shortest commercial flight in the world connects two Scottish islands, Westray and Papa Westray, in under two minutes."
+  },
+  {
+    "id": 227,
+    "curiosity": "Kangaroo rats can survive their entire lives without ever drinking water, getting moisture from seeds."
+  },
+  {
+    "id": 228,
+    "curiosity": "A group of sharks is called a shiver."
+  },
+  {
+    "id": 229,
+    "curiosity": "The human skeleton is made up of 206 bones in adulthood, compared to about 270 at birth."
+  },
+  {
+    "id": 230,
+    "curiosity": "Coconuts are not botanically nuts; they are drupes."
+  },
+  {
+    "id": 231,
+    "curiosity": "Snow leopards cannot roar and use their thick tails as scarves to keep their faces warm."
+  },
+  {
+    "id": 232,
+    "curiosity": "A group of geese on the ground is called a gaggle, while in flight it is called a skein."
+  },
+  {
+    "id": 233,
+    "curiosity": "The speed of light in a vacuum is approximately 299,792 kilometers per second."
+  },
+  {
+    "id": 234,
+    "curiosity": "Moles can dig tunnels up to 300 feet long in a single night."
+  },
+  {
+    "id": 235,
+    "curiosity": "The first product to have a barcode scanned at a checkout counter was a pack of Wrigley's Juicy Fruit chewing gum in 1974."
+  },
+  {
+    "id": 236,
+    "curiosity": "Pufferfish inflate themselves with water or air to look much larger to predators."
+  },
+  {
+    "id": 237,
+    "curiosity": "A group of unicorns is called a blessing."
+  },
+  {
+    "id": 238,
+    "curiosity": "The Earth is not a perfect sphere; it bulges slightly at the equator due to its rotation."
+  },
+  {
+    "id": 239,
+    "curiosity": "Albatrosses can sleep while flying over the open ocean."
+  },
+  {
+    "id": 240,
+    "curiosity": "The word 'alphabet' comes from the first two letters of the Greek alphabet: alpha and beta."
+  },
+  {
+    "id": 241,
+    "curiosity": "A group of swans is called a bevy or a wedge when flying."
+  },
+  {
+    "id": 242,
+    "curiosity": "Peacocks are the males of the species; females are called peahens."
+  },
+  {
+    "id": 243,
+    "curiosity": "The driest place on Earth is the McMurdo Dry Valleys in Antarctica, where it has not rained for nearly two million years."
+  },
+  {
+    "id": 244,
+    "curiosity": "Spiders recycle their webs by eating them before spinning new ones."
+  },
+  {
+    "id": 245,
+    "curiosity": "A group of bats is called a colony or a cauldron."
+  },
+  {
+    "id": 246,
+    "curiosity": "The human heart beats roughly 100,000 times every day."
+  },
+  {
+    "id": 247,
+    "curiosity": "Red pandas use their bushy tails for balance and warmth in snowy mountain habitats."
+  },
+  {
+    "id": 248,
+    "curiosity": "The Mona Lisa has no clearly visible eyebrows or eyelashes."
+  },
+  {
+    "id": 249,
+    "curiosity": "A group of foxes is called a skulk or a leash."
+  },
+  {
+    "id": 250,
+    "curiosity": "Sound cannot travel through outer space, but radio waves can."
+  },
+  {
+    "id": 251,
+    "curiosity": "Carrots were originally purple and yellow before orange varieties were cultivated in the Netherlands."
+  },
+  {
+    "id": 252,
+    "curiosity": "A group of otters in the water is called a raft."
+  },
+  {
+    "id": 253,
+    "curiosity": "The mantis shrimp has 16 types of color-receptive cones in its eyes, compared to just three in humans."
+  },
+  {
+    "id": 254,
+    "curiosity": "Mount Vesuvius is the only active volcano on mainland Europe."
+  },
+  {
+    "id": 255,
+    "curiosity": "A group of turtles is called a bale."
+  },
+  {
+    "id": 256,
+    "curiosity": "Opossums have a natural immunity to most snake venoms."
+  },
+  {
+    "id": 257,
+    "curiosity": "The human tongue is the only muscle in the body that is attached at only one end."
+  },
+  {
+    "id": 258,
+    "curiosity": "A group of camels is called a caravan."
+  },
+  {
+    "id": 259,
+    "curiosity": "Jupiter's Great Red Spot is a giant storm that has been raging for centuries."
+  },
+  {
+    "id": 260,
+    "curiosity": "Sea horses have no teeth and no stomach, so food passes through their digestive systems quickly."
+  },
+  {
+    "id": 261,
+    "curiosity": "A group of peacocks is called an ostentation."
+  },
+  {
+    "id": 262,
+    "curiosity": "The longest hiccuping spree on record lasted 68 years."
+  },
+  {
+    "id": 263,
+    "curiosity": "Koalas sleep up to 18 to 22 hours a day because eucalyptus leaves provide very little energy."
+  },
+  {
+    "id": 264,
+    "curiosity": "A group of whales is called a pod."
+  },
+  {
+    "id": 265,
+    "curiosity": "The first vending machines in ancient Greece dispensed holy water when a coin was inserted."
+  },
+  {
+    "id": 266,
+    "curiosity": "Fireflies produce light through a chemical reaction called bioluminescence with almost zero heat loss."
+  },
+  {
+    "id": 267,
+    "curiosity": "A group of dolphins is also called a pod."
+  },
+  {
+    "id": 268,
+    "curiosity": "The Amazon Rainforest produces about 20% of the world's oxygen through photosynthesis, though most is consumed locally."
+  },
+  {
+    "id": 269,
+    "curiosity": "Giraffes only need about 30 minutes to two hours of sleep per day."
+  },
+  {
+    "id": 270,
+    "curiosity": "A group of leopards is called a leap."
+  },
+  {
+    "id": 271,
+    "curiosity": "The human body contains more bacterial cells than human cells, though bacterial cells are much smaller."
+  },
+  {
+    "id": 272,
+    "curiosity": "Bumblebees can fly higher than Mount Everest in controlled chamber tests."
+  },
+  {
+    "id": 273,
+    "curiosity": "A group of monkeys is called a troop or a barrel."
+  },
+  {
+    "id": 274,
+    "curiosity": "The tongue of a giraffe is dark purple or bluish-black to protect it from sunburn while eating leaves."
+  },
+  {
+    "id": 275,
+    "curiosity": "A group of bears is called a sleuth or a sloth."
+  },
+  {
+    "id": 276,
+    "curiosity": "The first novel ever written on a typewriter was 'The Adventures of Tom Sawyer' by Mark Twain."
+  },
+  {
+    "id": 277,
+    "curiosity": "Scorpions glow bright blue-green under ultraviolet light."
+  },
+  {
+    "id": 278,
+    "curiosity": "A group of parrots is called a pandemonium."
+  },
+  {
+    "id": 279,
+    "curiosity": "The Earth's inner core is as hot as the surface of the Sun, yet remains solid due to immense pressure."
+  },
+  {
+    "id": 280,
+    "curiosity": "Cats spend roughly 70% of their lives sleeping."
+  },
+  {
+    "id": 281,
+    "curiosity": "A group of vultures in flight is called a kettle."
+  },
+  {
+    "id": 282,
+    "curiosity": "The word 'quarantine' comes from the Italian words 'quaranta giorni,' meaning forty days."
+  },
+  {
+    "id": 283,
+    "curiosity": "Electric eels can generate shocks of up to 600 volts."
+  },
+  {
+    "id": 284,
+    "curiosity": "A group of seals is called a bob or a harem."
+  },
+  {
+    "id": 285,
+    "curiosity": "The Eiffel Tower is repainted every seven years, requiring about 60 tons of paint."
+  },
+  {
+    "id": 286,
+    "curiosity": "Ostriches can run faster than horses, reaching speeds up to 45 miles per hour."
+  },
+  {
+    "id": 287,
+    "curiosity": "A group of hyenas is called a cackle."
+  },
+  {
+    "id": 288,
+    "curiosity": "The first video uploaded to YouTube was titled 'Me at the zoo' on April 23, 2005."
+  },
+  {
+    "id": 289,
+    "curiosity": "Star-nosed moles can identify and eat prey in less than a quarter of a second."
+  },
+  {
+    "id": 290,
+    "curiosity": "A group of cobras is called a quiver."
+  },
+  {
+    "id": 291,
+    "curiosity": "The Pacific Ocean contains more than half of all the free water on Earth."
+  },
+  {
+    "id": 292,
+    "curiosity": "Hedgehogs are immune to certain snake venoms thanks to a protein called erinacin."
+  },
+  {
+    "id": 293,
+    "curiosity": "A group of crocodiles is called a bask or a float."
+  },
+  {
+    "id": 294,
+    "curiosity": "The human brain generates enough electricity while awake to power a small LED light bulb."
+  },
+  {
+    "id": 295,
+    "curiosity": "Armadillos are the only mammals besides humans that can contract leprosy."
+  },
+  {
+    "id": 296,
+    "curiosity": "A group of pelicans is called a squadron or a pod."
+  },
+  {
+    "id": 297,
+    "curiosity": "The world's largest desert is actually Antarctica, as deserts are defined by low precipitation rather than heat."
+  },
+  {
+    "id": 298,
+    "curiosity": "Blue jays mimic the calls of hawks to scare away other birds from food sources."
+  },
+  {
+    "id": 299,
+    "curiosity": "A group of gorillas is called a band."
+  },
+  {
+    "id": 300,
+    "curiosity": "The average pencil can draw a line about 35 miles long before running out of graphite."
+  }
+]
